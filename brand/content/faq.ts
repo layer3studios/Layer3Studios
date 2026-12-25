@@ -29,7 +29,7 @@ export const faqItems: FaqItem[] = [
   },
   {
     q: "What languages and stacks do you review?",
-    a: "[DECIDE — list them specifically. Saying 'anything' reads as inexperience.]",
+    a: "Mostly JavaScript and TypeScript: React, Next.js, Node, and the databases behind them. If yours is something else, ask first. We'll tell you straight whether we're the right people to read it.",
   },
   {
     q: "How big a repo can you review for free?",
