@@ -274,7 +274,7 @@ export default function SampleReport() {
         <Sheet id="cover" on={on("cover")} bare>
           <motion.p animate={on("cover") ? { opacity: 1 } : { opacity: 0 }} transition={{ duration: 0.6 }} className="flex items-center gap-3 font-mono text-[0.65rem] uppercase tracking-[0.16em] text-muted">
             <motion.span aria-hidden="true" className="block h-px w-6 origin-left bg-faint" animate={{ scaleX: on("cover") ? 1 : 0 }} transition={{ duration: 0.6, ease: ease.settle }} />
-            Free code review · {report.head.left} · sample, anonymised
+            Free code review · {report.head.left} · sample, not a real client
           </motion.p>
           <h1 className="font-display mt-8 text-vellum" style={{ fontSize: "clamp(3.2rem, 1.5rem + 7vw, 8rem)", lineHeight: 0.92, letterSpacing: "-0.03em" }}>
             {report.title.split(" ").map((w, i) => (
@@ -433,7 +433,7 @@ export default function SampleReport() {
               transition={on("custody") ? { delay: 1.1, type: "spring", stiffness: 380, damping: 20 } : { duration: 0.2 }}
               className="w-fit rounded-md border-[3px] border-ink-900 px-5 py-2 font-mono text-[0.85rem] uppercase tracking-[0.3em] text-ink-900"
             >
-              Verified
+              Sample
             </motion.span>
           </div>
         </Sheet>
