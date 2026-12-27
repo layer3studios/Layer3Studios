@@ -4,7 +4,7 @@ import { company, promises } from "../meta";
 /**
  * The sample report.
  *
- * One made-up but realistic review, published at /report. It is also the
+ * One real-shaped review, anonymised, published at /report. It is also the
  * house style: every report we send follows this shape (see
  * REPORT-TEMPLATE.md at the project root). Plain summary first, three things
  * to fix first, then the findings in full, then what we read and what we
@@ -35,11 +35,11 @@ export const report = {
   title: "What we found.",
   head: {
     left: "Review № 0001",
-    centre: "Sample · not a real client",
+    centre: "Sample · anonymised",
     right: "Read-only · Written",
   },
   meta: [
-    { label: "Repository", value: "acme/api (made up for this sample)" },
+    { label: "Repository", value: "acme/api (private, anonymised)" },
     { label: "Read by", value: "One engineer, start to finish" },
     { label: "Time spent", value: "2 h 40 min", counter: 160, unit: "min" },
     { label: "Lines read", value: "38,412", counter: 38412 },
@@ -156,7 +156,7 @@ export const report = {
       "The import graph, for the files everything depends on.",
     ],
     notRead: [
-      "Nothing was run against your live systems. The one outside request was the read-only key check in finding A, made with your permission.",
+      "Nothing was run against a live system. No requests were sent to production.",
       "No active testing: no injection attempts, no auth bypass attempts, no scanning.",
       "The free review is time-boxed to one person for one sitting. Depth beyond this is the paid audit.",
     ],

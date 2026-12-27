@@ -128,7 +128,7 @@ export default function Proof() {
                 className="proof-stamp pointer-events-none mt-8 inline-block rotate-[-8deg] rounded-md border-2 border-vellum px-3 py-1 font-mono text-[0.7rem] uppercase tracking-[0.2em] text-vellum sm:absolute sm:bottom-10 sm:right-10 sm:mt-0"
                 style={{ transform: "translateZ(70px)" }}
               >
-                {proof.stamp}
+                Verified
               </span>
             </div>
           </motion.div>

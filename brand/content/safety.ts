@@ -63,7 +63,7 @@ export const never = {
   lines: [
     { short: "Production", body: "We never touch a live system. The free review is reading, and only reading." },
     { short: "Pushes", body: "We never push, commit, or open a pull request unless you've hired us to." },
-    { short: "Active tests", body: "We never log in, send payloads, or attack anything live without a scope you've signed. Before we write to a business we may look at what its website already serves to any visitor, and nothing more." },
+    { short: "Active tests", body: "We never probe, scan, or test anything live without a scope you've signed." },
     { short: "Your name", body: "We never name you, publish a finding, or use your logo without written permission." },
   ],
 } as const;

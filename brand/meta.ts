@@ -5,8 +5,9 @@ export const company = {
   /** Used where the name starts a sentence. */
   nameCapitalised: "Layer3studios",
   tagline: "We read your code and tell you what's exposed.",
-  email: "hello@layer3studios.in",
-  url: "https://layer3studios.in",
+  email: "hello@layer3studios.com",
+  /** TODO: replace before launch. */
+  url: "https://layer3studios.com",
   foundedYear: 2025,
 } as const;
 

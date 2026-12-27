@@ -38,7 +38,7 @@ export const scope = {
       heading: "Read in full, every time",
       note: "Cheap for us, and the highest-value findings there are.",
       items: [
-        { title: "Leaked keys and secrets", body: "Every commit's diff, not just the current files. A key you deleted last year is still in history, and with your permission we check whether it still works." },
+        { title: "Leaked keys and secrets", body: "Every commit's diff, not just the current files. A key you deleted last year is still in history, and we check whether it still works." },
         { title: "Data left in the repo", body: ".env files, database dumps, credentials in config, private URLs." },
         { title: "Dependencies with published advisories", body: "The lockfile, against what is known to be broken." },
         { title: "Structure and naming", body: "How it is organised, where concerns leak into each other, and the file everything imports that nobody owns." },

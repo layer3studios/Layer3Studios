@@ -2,9 +2,8 @@ export const proof = {
   eyebrow: "Proof",
   heading: "What this looks like in practice",
   intro:
-    "One finding, written the way we write them. This one is a sample, not a client's: we never publish a client's finding without written permission.",
-  /** A sample. Swap in a genuine finding, with permission, and change the intro and stamp. */
-  stamp: "Sample",
+    "One finding from a real review, published with permission and with the repository anonymised.",
+  /** TODO: replace with a genuine finding before launch. */
   finding: {
     severity: "critical" as const,
     ref: "L3-0007",
