@@ -142,7 +142,8 @@ export async function POST(req: Request) {
     const e = explain(err);
     // The detail goes to the server log; the visitor gets the short version.
     console.error("[enquiry]", e.message);
-    return NextResponse.json({ error: e.publicMessage, code: e.code }, { status: 502 });
+    // 500, not 502: Cloudflare swaps a 502 body for its own page and hides the reason.
+    return NextResponse.json({ error: e.publicMessage, code: e.code }, { status: 500 });
   }
 
   recordSend(ip);
